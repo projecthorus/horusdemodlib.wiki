@@ -14,3 +14,9 @@ cmake .. -G "MinGW Makefiles"
 mingw32-make
 ```
 If all goes well you should now have libhorus.dll in the build/src directory.
+
+### Issues
+This doesn't build completely statically, and the following DLLs seem to be required for this dll to work on other Windows installs:
+* libgcc_s_seh-1.dll
+* libwinpthread-1.dll
+* libstdc++-6.dll (maybe...)
