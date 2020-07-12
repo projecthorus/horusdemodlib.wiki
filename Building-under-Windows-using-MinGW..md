@@ -20,3 +20,5 @@ This doesn't build completely statically, and the following DLLs seem to be requ
 * libgcc_s_seh-1.dll
 * libwinpthread-1.dll
 * libstdc++-6.dll (maybe...)
+
+TODO: Incorporate the fixes for this described here: https://stackoverflow.com/questions/18138635/mingw-exe-requires-a-few-gcc-dlls-regardless-of-the-code
