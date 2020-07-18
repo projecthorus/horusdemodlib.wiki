@@ -26,7 +26,7 @@ $$CALLSIGN,other,fields,here*CRC16\n
 ```
 Note the use of at least two (2) '$' symbols at the start of the sentence. This is used as a 'unique word' for packet detection, and must be present. Other quantities of '$'s will result in the packet *not* being detected.
 
-Only RTTY telemetry with the following parameters are supported in t:
+Only RTTY telemetry with the following parameters are supported:
 * Baud Rate: Default 100, though this can be set arbitrarily with the --rate command-line argument.
 * Tone Spacing: 150 to ~1 kHz will work
 * Encoding: 
@@ -36,6 +36,8 @@ Only RTTY telemetry with the following parameters are supported in t:
 * CRC: CRC16-CCITT (as big-endian hex at the end of the sentence)
 
 To enable RTTY demodulation, you will need to replace the `MODE` definition with `rtty7n2` (or the desired mode) in the supplied startup scripts.
+
+**Note: The RTTY demodulator in horusdemodlib does not operate on a byte-by-byte basis like fldigi. Updates are only provided by the modem when a header and CRC are detected.**
 
 ## Usage - Horus Demod
 The `horus_demod` binary accepts 48khz 16-bit signed-integer samples via stdin, and can decode either RTTY or the MFSK (binary) packets. Successfuly decoded packets are output via stdout, and debug information is provided via stderr. Refer to the [GQRX RX Guide](https://github.com/projecthorus/horusbinary/wiki/1.2---RX-Guide-using-GQRX-(Linux-and-OSX)#2---software-dependencies--compilation) for dependency and compilation instructions.
