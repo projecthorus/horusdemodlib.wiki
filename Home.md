@@ -3,6 +3,13 @@
 ![Horus Binary Modem FFT](https://github.com/projecthorus/horusdemodlib/raw/master/doc/modem_fft.jpg)
 Above: Spectrogram of the Horus Binary 4-FSK modem signal.
 
+### Authors
+Written by: 
+* Python Library - Mark Jessop <vk5qi@rfhead.net>
+* FSK Modem - [David Rowe](http://rowetel.com)
+* FSK Modem Python Wrapper - [XSSFox](https://twitter.com/xssfox)
+* LDPC Codes - [Bill Cowley](http://lowsnr.org/)
+
 ## What is it?
 This repository contains:
 * libhorus - A C library containing a high performance 2/4-FSK-demodulator (originally developed as part of the [Codec2](https://github.com/drowe67/codec2) project by [David Rowe](http://rowetel.com)), along with Golay and LDPC forward-error correction algorithms.
