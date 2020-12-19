@@ -39,7 +39,7 @@ The 32-byte format is proposed to become the new 'standard' HorusBinary telemetr
 |7| float | 4 | Latitude |
 |11| float | 4 | Longitude |
 |15 | uint16 | 2 | Altitude (m) |
-|17 | uint8 | 1 | Speed (kts) |
+|17 | uint8 | 1 | Speed (kph) |
 |18 | uint8 | 1 | Satellites | 
 |19 | int8 | 1 | Temperature (deg C) |
 |20 | uint8 | 1 | Battery Voltage |
