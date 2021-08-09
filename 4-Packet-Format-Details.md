@@ -20,7 +20,7 @@ Payload IDs are shared between the v1 and 16-byte modes, which only have a singl
 |6| float | 4 | Latitude |
 |10| float | 4 | Longitude |
 |14 | uint16 | 2 | Altitude (m) |
-|16 | uint8 | 1 | Speed (kts) |
+|16 | uint8 | 1 | Speed (kph) |
 |17 | uint8 | 1 | Satellites | 
 |18 | int8 | 1 | Temperature (deg C) |
 |19 | uint8 | 1 | Battery Voltage |
