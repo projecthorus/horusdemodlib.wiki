@@ -17,7 +17,7 @@ Packets are then transmitted using **4FSK modulation**, at **100 baud**. Symbols
 A worked example for generating and encoding these packets is available in the [RS41HUP](https://github.com/darksidelemm/RS41HUP/blob/master/main.c#L401) repository.
 
 ### Horus Binary v2 Modes
-These are still in development, but will consist of 16 and 32-byte packets, with r=1/2 LDPC encoding.
+These are still in development, but will consist of 16 and 32-byte packets, with Golay (23,12) coding.
 
 ### RTTY (UKHAS-Standard Sentences)
 [UKHAS-standard](https://ukhas.org.uk/communication:protocol) telemetry sentences sent via RTTY can also be decoded by this modem, which slightly better performance than fldigi. This telemetry take the general form:
