@@ -26,7 +26,7 @@ Payload IDs are shared between the v1 and 16-byte modes, which only have a singl
 |19 | uint8 | 1 | Battery Voltage |
 |20 | uint16 | 2 | CRC16-CCITT Checksum |
 
-### Horus Binary v2 - 32 byte format (Fixed portion)
+### Horus Binary v2 - 32 byte format (Fixed portion) - NOT YET IMPLEMENTED
 The 32-byte format is proposed to become the new 'standard' HorusBinary telemetry format. It is based on the 22-byte format above, but with an expanded payload ID field to allow for more unique callsigns, and additional space is available for custom data.
 
 |Byte No. |Data Type|Size (bytes)|Description|
@@ -48,7 +48,7 @@ The 32-byte format is proposed to become the new 'standard' HorusBinary telemetr
 
 The custom data fields must be described in [this json file](https://github.com/projecthorus/horusdemodlib/blob/master/custom_field_list.json) which will need a new entry added for each new callsign. 
 
-### Horus Binary v2 - 16-byte Format
+### Horus Binary v2 - 16-byte Format - NOT YET IMPLEMENTED
 
 The 16-byte format is intended to be used as a 'last-resort' telemetry mode, for cases where SNR is expected to be extremely low, and is hence not expected to be required for all flights. As such, the data which can be transmitted through it is fairly limited. Single-byte payload IDs are retained, but the resolution of the sequence number, time, and lat/lon fields are decreased. 
 
