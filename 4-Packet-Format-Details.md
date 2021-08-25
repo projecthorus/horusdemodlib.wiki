@@ -26,7 +26,7 @@ Payload IDs are shared between the v1 and 16-byte modes, which only have a singl
 |19 | uint8 | 1 | Battery Voltage |
 |20 | uint16 | 2 | CRC16-CCITT Checksum |
 
-### Horus Binary v2 - 32 byte format (Fixed portion) - NOT YET IMPLEMENTED
+### Horus Binary v2 - 32 byte format (Fixed portion) - Under Beta.
 The 32-byte format is proposed to become the new 'standard' HorusBinary telemetry format. It is based on the 22-byte format above, but with an expanded payload ID field to allow for more unique callsigns, and additional space is available for custom data.
 
 |Byte No. |Data Type|Size (bytes)|Description|
