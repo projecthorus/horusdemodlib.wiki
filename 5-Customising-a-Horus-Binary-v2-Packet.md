@@ -107,4 +107,4 @@ $ python horus-gui.py --payload-id-list my_payload_id_list.txt --custom-field-li
 
 
 ## Requesting an Update to horusdemodlib
-Once you have a working custom field description section, please [raise an issue](https://github.com/projecthorus/horusdemodlib/issues) on this repository with the information. It will then get reviewed (I'm usually pretty quick with this!) and added into the repository.
+Once you have a working custom field description section, please [raise an issue](https://github.com/projecthorus/horusdemodlib/issues) on this repository with the information. It will then get reviewed (I'm usually pretty quick with this!) and added into the repository. These updates will then be automatically downloaded by all horus-gui and horusdemodlib users when they next start the software.
