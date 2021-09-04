@@ -4,9 +4,9 @@ As part of these changes, it will be possible to use either 16 or 32 byte packet
 ## Payload IDs
 All of the Horus Binary packet formats use a numerical payload ID instead of a textual callsign. These payload IDs are decoded to a textual callsign during the decoding process through the [payload ID list](https://github.com/projecthorus/horusdemodlib/blob/master/payload_id_list.txt). Users can request their own payload ID by either [raising an issue](https://github.com/projecthorus/horusdemodlib/issues) on this repository, or raising a [pull request](https://github.com/projecthorus/horusdemodlib/pulls) with the required changes.
 
-Payload IDs are shared between the v1 and 16-byte modes, which only have a single-byte payload ID field. The v2 32-byte modes enable a large number of payload IDs, and so payloads using only these modes will be allocated IDs > 256 to enable the 0-255 range priority for v1 and 16-byte v2 payloads.
+Payload IDs are shared between the v1 and 16-byte modes, which only have a single-byte payload ID field. The v2 32-byte mode enables a large number of payload IDs, and so payloads using this mode will be allocated IDs > 256 to enable the 0-255 range priority for v1 and 16-byte v2 payloads.
 
-## Packet Formats (Uncoded)
+## Packet Formats (Before Encoding)
 
 ### Horus Binary v1 (22 bytes)
 
