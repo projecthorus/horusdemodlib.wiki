@@ -70,6 +70,8 @@ While the `struct` entry tells us how to split the bytes into different fields, 
 For each field that is decoded by the `struct` definition, we need to have an entry in the `fields` section. Each entry consists of a field name (e.g. 'external_temperature'), and a value with indicates if any additional post-processing is done to the data. The following values are supported:
 * `none` - No additional post-processing of the value. The value is converted to a string using standard Python type conversion (e.g. `str(value)` )
 * `battery_5v_byte` - Interpret an unsigned 8-bit integer as a battery voltage, where 0 = 0v, 255 = 5.0V, with linear steps in between.
+* `divide_by_10` - Interpret an integer (signed or unsigned, 8-bit or larger) as a fixed-point value, and divide it by 10. (e.g. 123 -> 12.3)
+* `divide_by_100` - Interpret an integer (signed or unsigned, 8-bit or larger) as a fixed-point value, and divide it by 100. (e.g. 123 -> 1.23)
 
 Additional post-processing functions can be added if necessary - these would need to be added to [delegates.py](https://github.com/projecthorus/horusdemodlib/blob/master/horusdemodlib/delegates.py#L144) - please let me know what you need!
 
