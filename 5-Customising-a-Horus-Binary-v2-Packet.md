@@ -51,7 +51,7 @@ Some common data types that we would expect within high-altitude balloon telemet
 * `b` - Signed 8-bit integer (-128 - 127)
 * `H` - Unsigned 16-bit integer (0-65535)
 * `h` - Signed 16-bit integer (-32768 - 32767)
-* `f` - 32-bit Floating-point number.
+* `f` - 32-bit Floating-point number (printed out to 6 decimal places)
 * `x` - A pad byte - not interpreted.
 
 
@@ -84,7 +84,7 @@ This is the same format produced when decoding a Horus Binary v1 packet.
 
 With the addition of the custom fields in the example above, it would look like:
 ```
-$$HORUSTEST,700,06:42:14,-34.00000,138.00000,100,0,10,40,3.10,10,-40,121,1.2345600128173828,11286*CRC16
+$$HORUSTEST,700,06:42:14,-34.00000,138.00000,100,0,10,40,3.10,10,-40,121,1.234560,11286*CRC16
 ```
 You will need to define an appropriate Habitat payload document for the field names to show up correctly on the HabHub tracker.
 
@@ -95,9 +95,9 @@ First up, make your modifications to the payload_id_list.txt (if necessary - ide
 
 Assuming you have the python horusdemodlib library installed, you can run:
 ```
-$ python -m horusdemodlib.decoder --decode 000158000C223800000000000000000000000000000102030405060708093666
-2021-09-04 21:36:12,084 INFO: Using existing payload/custom-field files.
-Decoded UKHAS String: $$4FSKTEST-V2,88,12:34:56,0.00000,0.00000,0,0,0,0,0.00,1,2,3,4,5,6,7,8,9*AF5F
+$ python -m horusdemodlib.decoder --decode 00015F000C223800000000000000000000000000000152069E3FC87BD20429BE
+2021-09-11 22:16:48,099 INFO: Using existing payload/custom-field files.
+Decoded UKHAS String: $$4FSKTEST-V2,95,12:34:56,0.00000,0.00000,0,0,0,0,0.00,1,1.234568,3.92,12.3,12.34*BBDB
 ```
 
 Replace the hex with your payload. If all goes well, you will get the UKHAS string printed to the terminal like in the example above. 
