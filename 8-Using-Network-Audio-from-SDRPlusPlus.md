@@ -13,4 +13,5 @@ There is further information on compiling SDR++ from source and getting the late
 ![SDR++ Overview](https://github.com/projecthorus/horusdemodlib/raw/master/doc/sdrplusplus_overview.jpg)
 
 
+## Demodulated Audio output via UDP
 ![SDR++ UDP Audio Output Settings](https://github.com/projecthorus/horusdemodlib/raw/master/doc/sdrplusplus_udp_out.jpg)
