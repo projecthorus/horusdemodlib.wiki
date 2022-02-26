@@ -52,7 +52,7 @@ Replace the payload ID with your V2 ID, once allocated. (Refer here: https://git
 ### Payload ID Settings - Horus V1 (Legacy mode)
 Horus Binary v1 settings start here: https://github.com/mikaelnousiainen/RS41ng/blob/main/src/config.h#L167
 
-The same notes as above apply - you should only need to update the payload ID.
+The same notes as above apply - you should only need to update the payload ID, which must be < 255.
 
 ### Other settings - Transmission Rate & Continuous Mode
 The gap between transmissions is defined here: https://github.com/mikaelnousiainen/RS41ng/blob/main/src/config.h#L34
