@@ -20,10 +20,11 @@ A worked example for generating and encoding these packets is available in the [
 The v2 mode works exactly the same way as the v1 mode, though with a [32-byte long packet](https://github.com/projecthorus/horusdemodlib/wiki/4-Packet-Format-Details#horus-binary-v2---32-byte-format). 
 
 ### RTTY (UKHAS-Standard Sentences)
-[UKHAS-standard](https://ukhas.org.uk/communication:protocol) telemetry sentences sent via RTTY can also be decoded by this modem, which slightly better performance than fldigi. This telemetry take the general form:
+[UKHAS-standard](https://ukhas.org.uk/communication:protocol) telemetry sentences sent via RTTY can also be decoded by this modem, with slightly better performance than fldigi. This telemetry takes the general form:
 ```
-$$CALLSIGN,other,fields,here*CRC16\n
+$$CALLSIGN,frame_counter,HH:MM:SS,latitude,longitude,altitude,other,fields,here*CRC16\n
 ```
+
 Note the use of at least two (2) '$' symbols at the start of the sentence. This is used as a 'unique word' for packet detection, and must be present. Other quantities of '$'s will result in the packet *not* being detected.
 
 Only RTTY telemetry with the following parameters are supported:
@@ -38,6 +39,8 @@ Only RTTY telemetry with the following parameters are supported:
 To enable RTTY demodulation, you will need to replace the `MODE` definition with `rtty7n2` (or the desired mode) in the supplied startup scripts.
 
 **Note: The RTTY demodulator in horusdemodlib does not operate on a byte-by-byte basis like fldigi. Updates are only provided by the modem when a header and CRC are detected.**
+
+When parsing telemetry for uploading to SondeHub-Amateur, only the basic fields shown above (up to altitude) are parsed.
 
 ## Usage - Horus Demod
 The `horus_demod` binary accepts 48khz 16-bit signed-integer samples via stdin, and can decode either RTTY or the MFSK (binary) packets. Successfuly decoded packets are output via stdout, and debug information is provided via stderr. Refer to the [GQRX RX Guide](https://github.com/projecthorus/horusbinary/wiki/1.2---RX-Guide-using-GQRX-(Linux-and-OSX)#2---software-dependencies--compilation) for dependency and compilation instructions.
