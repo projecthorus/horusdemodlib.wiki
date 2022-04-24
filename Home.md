@@ -55,7 +55,7 @@ These radiosondes are launched in many places around the world, so go hunting an
 
 **If you are going to fly your own payload using Horus Binary, you must get a payload ID allocated for your use. This can be done by submitting an issue or a pull request to this repository, or e-mailing me at vk5qi (at) rfhead.net**
 
-You will also need to set up a [Habitat Payload Document](https://github.com/projecthorus/horusdemodlib/wiki/6-Setting-up-a-Habitat-Payload-Document), so that the payload telemetry appears on the tracker.
+For a payload to show up on the HabHub tracker, you will also need to set up a [Habitat Payload Document](https://github.com/projecthorus/horusdemodlib/wiki/6-Setting-up-a-Habitat-Payload-Document). Payloads will automatically appear on the [SondeHub-Amateur tracker](https://amateur.sondehub.org/) with no configuration required.
 
 For further information on configuring the RS41ng firmware for Horus Binary transmissions, [refer here](https://github.com/projecthorus/horusdemodlib/wiki/9-Recommended-RS41ng-Configuration-for-Horus-Binary).
 
