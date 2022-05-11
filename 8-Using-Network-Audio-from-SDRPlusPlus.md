@@ -10,7 +10,7 @@ There is further information on compiling SDR++ from source and getting the late
 ## Making an RTLSDR work under Windows
 If you want to use an RTLSDR, you will probably need to use the 'Zadig' utility to install the WinUSB driver. There is a short guide available here: https://www.rtl-sdr.com/getting-the-rtl-sdr-to-work-on-windows-10/
 
-## Receiving using a RTLSDR (or other SDRs)
+## Receiving using an RTLSDR (or other SDRs)
 The following figure presents an overview of the SDR++ window, showing a Horus Binary signal being received (outlined in red).
 
 ![SDR++ Overview](https://github.com/projecthorus/horusdemodlib/raw/master/doc/sdrplusplus_overview.jpg)
