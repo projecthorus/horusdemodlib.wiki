@@ -53,14 +53,14 @@ We can string these applications together in the command shell using 'pipes', as
 
 ### Demodulating from a Sound Card
 ```
-$ sox -d -r 48k -c 1 -t s16 - | ./horus_demod -m binary - - | python -m horusdemodlib.uploader
+$ sox -d -r 48k -c 1 -t s16 - | ./horus_demod -m binary -g --stats=5 - - | python -m horusdemodlib.uploader
 ```
 The above command records from the default sound device.
 
 ### Demodulating using rtl_fm
 This assumes you want to use an rtl-sdr dongle on a headless Linux machine.
 ```
-rtl_fm -M raw -F9 -s 48000 -p 0 -f 434645000 | ./horus_demod -q -m binary --fsk_lower=1000 --fsk_upper=10000 - - | python -m horusdemodlib.uploader
+rtl_fm -M raw -F9 -s 48000 -p 0 -f 434645000 | ./horus_demod -q -m binary -g --stats=5 --fsk_lower=1000 --fsk_upper=10000 - - | python -m horusdemodlib.uploader
 ```
 Tune 5 kHz below the expected centre frequency (i.e. 434.650 MHz - 5000 Hz = 434.645000 MHz = 434645000 Hz, as above), and make sure your dongle has a known PPM adjustment.
 
