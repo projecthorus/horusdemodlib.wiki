@@ -6,7 +6,7 @@ All of the Horus Binary packet formats use a numerical payload ID instead of a t
 
 Payload IDs are shared between the v1 and 16-byte modes, which only have a single-byte payload ID field. The v2 32-byte mode enables a large number of payload IDs, and so payloads using this mode will be allocated IDs > 256 to enable the 0-255 range priority for v1 and 16-byte v2 payloads.
 
-## Packet Formats (Before Encoding)
+## Packet Formats
 
 ### Horus Binary v1 (22 bytes)
 
