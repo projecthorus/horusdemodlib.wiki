@@ -44,7 +44,13 @@ It's easiest to demodulate telemetry using Horus-GUI. [Use this setup guide.](ht
 ### Raspberry Pi 'Headless' Setup
 It's also possible to make a 'headless' (no screen) receiver using a RTL-SDR and a Raspberry Pi (or some other small Linux machine). Follow [this guide](https://github.com/projecthorus/horusdemodlib/wiki/1.2--Raspberry-Pi-'Headless'-RX-Guide).
 
-## General Info
+### Commonly Used Frequencies
+Horus Binary transmissions are usually found on the 70cm amateur radio band. Some commonly used frequencies are as follows:
+* Australia: 434.200 MHz USB
+* Europe (Poland): 437.600 MHz USB
+* USA (California): 431.050 MHz USB
+
+## General Modem Info
 There is also some general information about running the modem from the command-line [available here](https://github.com/projecthorus/horusdemodlib/wiki/2---Modem-Details#usage---horus-demod).
 
 ## How do I transmit it?
