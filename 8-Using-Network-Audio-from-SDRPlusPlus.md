@@ -4,6 +4,7 @@
 
 ## Getting SDR++
 You can get the latest SDR++ release from here: https://github.com/AlexandreRouma/SDRPlusPlus/releases
+I recommend using the latest 'nightly' build, as there hasn't been a proper release of SDR++ for far too long. Look for the 'SDR++ Nightly Build' section at the top of the releases page, and click the 'Assets' button to get a list of release downloads. 
 
 There is further information on compiling SDR++ from source and getting the latest 'nightly' builds here: https://github.com/AlexandreRouma/SDRPlusPlus#installing
 
