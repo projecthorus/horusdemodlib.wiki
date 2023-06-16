@@ -9,6 +9,7 @@ Payload IDs are shared between the v1 and 16-byte modes, which only have a singl
 ## Packet Formats
 
 ### Horus Binary v1 (22 bytes)
+**Note: This packet format has now been retired, and the Horus v2 format is now in use.**
 
 |Byte No. |Data Type|Size (bytes)|Description|
 |---|---|---|---|
