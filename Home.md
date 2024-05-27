@@ -47,8 +47,10 @@ It's also possible to make a 'headless' (no screen) receiver using a RTL-SDR and
 
 ### Commonly Used Frequencies
 Horus Binary transmissions are usually found on the 70cm amateur radio band. Some commonly used frequencies are as follows:
-* Australia: 434.200 MHz USB
-* Europe (Poland): 437.600 MHz USB
+* Australia: 434.200 MHz USB (with secondary payloads on 434.210 MHz)
+* Europe
+ * Western Europe: 434.714 MHz USB
+ * Poland: 437.600 MHz USB
 * USA (California): 431.050 MHz USB
 
 You can also often find the frequency of flights by looking at the payload information detail on https://amateur.sondehub.org/ 
