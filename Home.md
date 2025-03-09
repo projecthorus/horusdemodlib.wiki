@@ -42,6 +42,8 @@ You can also use software-defined radio receivers, such as the ubiquitous [RTL-S
 ### Windows / Linux / OSX
 It's easiest to demodulate telemetry using Horus-GUI. [Use this setup guide.](https://github.com/projecthorus/horusdemodlib/wiki/1.1-Horus-GUI-Reception-Guide-(Windows-Linux-OSX))
 
+We now also have a browser-based Horus Binary decoder available at https://horus.sondehub.org/ ! 
+
 ### Raspberry Pi 'Headless' Setup
 It's also possible to make a 'headless' (no screen) receiver using a RTL-SDR and a Raspberry Pi (or some other small Linux machine). Follow [this guide](https://github.com/projecthorus/horusdemodlib/wiki/1.2--Raspberry-Pi-'Headless'-RX-Guide).
 
