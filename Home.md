@@ -70,6 +70,8 @@ I can recommend the following firmware to flash onto these radiosondes:
 * [RS41ng](https://github.com/mikaelnousiainen/RS41ng) - Highly featured, supports lots of external sensor options, and can also transmit other modes.
 * [RS41HUP_V2](https://github.com/whallmann/RS41HUP_V2) - More cut-down firmware, uses a bit less power than RS41ng.
 
+There is also replacement firmware for Meteomodem M20 radiosondes available here: https://github.com/sq2ips/m20-custom-firmware
+
 Roel Kroes has also written firmware for a custom balloon payload using the RadioLib method, available here: https://github.com/RoelKroes/HorusBinary_Tracker
 
 **If you are going to fly your own payload using Horus Binary, you must get a payload ID allocated for your use. This can be done by [submitting an issue](https://github.com/projecthorus/horusdemodlib/issues/new/choose) or a pull request to this repository, or e-mailing me at vk5qi (at) rfhead.net - NOTE: I will no longer be assigning Horus v1 IDs. Please switch to using firmware that supports the Horus Binary v2 format, e.g. [RS41ng](https://github.com/mikaelnousiainen/RS41ng)**
