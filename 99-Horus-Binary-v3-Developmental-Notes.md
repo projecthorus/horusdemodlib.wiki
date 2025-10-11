@@ -66,6 +66,7 @@ This would be:
 array([1, 0, 0, 1, 0, 1, 1, 0, 0, 1, 1, 0, 1, 0, 0, 1])
 ```
 
+We could use different rows of the matrix for different packet lengths, this might reduce the need to run multiple packet extractions as the packet is clocked through the buffer.
 
 
 ## Coded Packet Sizes
