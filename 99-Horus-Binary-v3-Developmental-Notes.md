@@ -3,8 +3,11 @@ Some discussion on a proposed Horus Binary v3 mode.
 # Aims of Horus Binary v3
 * More customisable packet format, allowing arbitrary callsigns (up to a certain length)
   * Use ASN1 for binary packing - lots of great work by xssfox on this.
-* Allow for more adjustable packet lengths, in blocks of 16 bytes.
+  * We will need packet sizes > 32 bytes for this. 48 bytes and bigger will be needed, depending on custom fields.
+  * Ideally we want to be able to support a range of packet lengths, e.g. 48 - 128 bytes in 16 byte increments.
 
+* Don't mess with the underlying modem! It works well. Change how we deal with the bits coming out of the modem.
+* Retain the current Golay(23,12) FEC. We have a known-good implementation on both PCs and microcontrollers. It's performing fine.
 
 ## Packet Extraction
 
