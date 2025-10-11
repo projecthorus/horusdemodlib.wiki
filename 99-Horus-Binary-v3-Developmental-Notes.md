@@ -3,6 +3,7 @@ Some discussion on a proposed Horus Binary v3 mode.
 # Aims of Horus Binary v3
 * More customisable packet format
   * Use ASN1 for binary packing - lots of great work by xssfox on this.
+    * See here: https://github.com/xssfox/horusbinaryv3
   * Allow for arbitrary callsigns (Up to some maximum length). No more Payload ID allocation.
   * We will need packet sizes > 32 bytes for this. 48 bytes and bigger will be needed, depending on custom fields.
   * Ideally we want to be able to support a range of packet lengths, e.g. 48 - 128 bytes in 16 byte increments.
