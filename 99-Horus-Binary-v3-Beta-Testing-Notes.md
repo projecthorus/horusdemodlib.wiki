@@ -70,6 +70,7 @@ When you test out the startup script, you can verify you're running the latest v
 ```
 INFO: horusdemodlib v0.5.x - horus_demod
 ```
+If you *don't* see this, then it's possible it's using an older version of horus_demod from a previous install.
 
 
 # How to Transmit
