@@ -57,6 +57,13 @@ Now install the testing version of this library by running:
 $ pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple/ horusdemodlib
 ```
 
+Note that there is no more needed to compile the C parts of the decoder! These are all included in the python package.
+
+To update to the most recent testing version, you would run:
+```
+$ pip install -U --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple/ horusdemodlib
+```
+
 From here you can follow the rest of the instructions in the [existing setup guide](https://github.com/projecthorus/horusdemodlib/wiki/1.2--Raspberry-Pi-'Headless'-RX-Guide#3-configuration-file-changes). Make sure you use the startup scripts from the directory you just git clone'd!
 
 When you test out the startup script, you can verify you're running the latest version by looking for a line with:
