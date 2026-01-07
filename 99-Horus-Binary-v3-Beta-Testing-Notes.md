@@ -12,7 +12,7 @@ Some key points about this new format:
 * Frame sizes (before forward error correction) can be either 32, 48, 64, 96, 128 or 184 bytes to accomodate the variable-size ASN.1 encoded packet. We expect that the 48 and 64 byte frame sizes will be the most common, with 48 bytes sufficient to transmit similar data to a Horus v2 packet. 
 * Payload IDs are replaced with a free-form callsign field - no more payload ID requests!
 * Custom fields can be added to the packet without the need for a separate custom field list. Some caveats apply, and we'll be providing guidance on how to optimally use the custom field capability.
-* The underlying 4FSK modem is (mostly) unchanged. Some modifications were required to handle the multiple packet lengths. We are still using Golay(23,12) FEC.
+* The underlying 4FSK modem is (mostly) unchanged. Some modifications were required to handle the multiple packet lengths. We are still using Golay(23,12) FEC. **The decoder is backwards compatible with Horus v1 and v2.**
 
 # How to Receive (while Horus v3 is in beta)
 We currently have Horus v3 implemented in the following:
