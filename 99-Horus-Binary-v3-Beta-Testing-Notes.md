@@ -4,7 +4,7 @@ Last Updated: 2026-01-08
 
 This page provides information on how you can get involved in testing out the Horus Binary v3 ('Horus v3') mode.
 
-# Aims of Horus Binary v3
+## Aims of Horus Binary v3
 Horus v3 was developed with the aim of making the transmitted packet format more flexible and (for the most part) _self-describing_.
 
 Some key points about this new format:
@@ -14,7 +14,7 @@ Some key points about this new format:
 * Custom fields can be added to the packet without the need for a separate custom field list. Some caveats apply, and we'll be providing guidance on how to optimally use the custom field capability.
 * The underlying 4FSK modem is (mostly) unchanged. Some modifications were required to handle the multiple packet lengths. We are still using Golay(23,12) FEC. **The decoder is backwards compatible with Horus v1 and v2.**
 
-# How to Receive (while Horus v3 is in beta)
+## How to Receive (while Horus v3 is in beta)
 We currently have Horus v3 implemented in the following:
 
 ### Cross-Platform - WebHorus-Dev
@@ -73,7 +73,7 @@ INFO: horusdemodlib v0.5.x - horus_demod
 If you *don't* see this, then it's possible it's using an older version of horus_demod from a previous install.
 
 
-# How to Transmit
+## How to Transmit
 Our test platform for Horus v3 transmissions has a reprogrammed Vaisala RS41 (RSM4x4/4x5 variant), running a fork of RS41-NFW - https://github.com/darksidelemm/rs41-nfw/tree/horusv3
 
 This is a bit of a hack at the moment, and the code doesn't appear to fit on the older RS41s (RSM412/422) which have less flash memory available. We're looking into ways of optimising the encoder.
