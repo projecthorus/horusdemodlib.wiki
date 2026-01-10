@@ -59,6 +59,9 @@ $ pip install --index-url https://test.pypi.org/simple/ --extra-index-url https:
 
 Note that there is no more needed to compile the C parts of the decoder! These are all included in the python package.
 
+If you end up with error messages along the lines of `ERROR: Could not build wheels for cffi which use PEP 517 and cannot be installed directly` then it means we may not be producing python wheels for your platform. You should be able to allow python to build the package automatically during install by installing some additional packages with: `sudo apt-get install python3-cffi libffi-dev`
+You should then be able to re-run the installation command above. It may take some time to build the package.
+
 To update to the most recent testing version, you would run:
 ```
 $ pip install -U --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple/ horusdemodlib
