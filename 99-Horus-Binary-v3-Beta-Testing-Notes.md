@@ -74,15 +74,15 @@ If you *don't* see this, then it's possible it's using an older version of horus
 
 
 ## How to Transmit
-Our test platform for Horus v3 transmissions has a reprogrammed Vaisala RS41 (RSM4x4/4x5 variant), running a fork of RS41-NFW - https://github.com/darksidelemm/rs41-nfw/tree/horusv3
+Our test platform for Horus v3 transmissions has a reprogrammed Vaisala RS41 (RSM4x4/4x5 variant), running a fork of RS41-NFW - https://github.com/darksidelemm/rs41-nfw/
 
-This is a bit of a hack at the moment, and the code doesn't appear to fit on the older RS41s (RSM412/422) which have less flash memory available. We're looking into ways of optimising the encoder.
+This is a bit of a hack at the moment, and the code doesn't appear to fit on the older RS41s (RSM4x2) which have less flash memory available. We're looking into ways of optimising the encoder.
 
 A few key points in this code:
 * We've just overridden Horus v2 with v3. 
-* Callsign is set here: https://github.com/darksidelemm/rs41-nfw/blob/horusv3/fw/fw-files/rs41-nfw/rs41-nfw.ino#L140
-* The Horus v3 packet is generated in this function: https://github.com/darksidelemm/rs41-nfw/blob/horusv3/fw/fw-files/rs41-nfw/rs41-nfw.ino#L932
-* All the standard v2 fields are sent.
-* If the sensor stalk functionality is enabled, then external temperature and external humidity data is sent. [See here](https://github.com/darksidelemm/rs41-nfw/blob/horusv3/fw/fw-files/rs41-nfw/rs41-nfw.ino#L1044).
-* The internal deviceDebugState variable is added as a custom field [here](https://github.com/darksidelemm/rs41-nfw/blob/horusv3/fw/fw-files/rs41-nfw/rs41-nfw.ino#L964).
+* Callsign is set here: https://github.com/darksidelemm/rs41-nfw/blob/main/fw/fw-files/rs41-nfw/rs41-nfw.ino#L144
+* The Horus v3 packet is generated in this function: https://github.com/darksidelemm/rs41-nfw/blob/main/fw/fw-files/rs41-nfw/rs41-nfw.ino#L955
+* The fields sent are equivalent to those sent in Horus v3
+* If the sensor stalk functionality is enabled, then external temperature and external humidity data is sent. [See here](https://github.com/darksidelemm/rs41-nfw/blob/main/fw/fw-files/rs41-nfw/rs41-nfw.ino#L1048).
+* The internal deviceDebugState variable is added as a custom field [here](https://github.com/darksidelemm/rs41-nfw/blob/main/fw/fw-files/rs41-nfw/rs41-nfw.ino#L963).
 
