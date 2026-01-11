@@ -30,7 +30,7 @@ We have an updated version of the horusdemodlib python library available in Test
 
 Make sure you have the following packages installed:
 ```
-python3-pip python3-venv git python3-cffi libffi-dev
+git python3-pip python3-venv python3-dev python3-cffi libffi-dev
 ```
 
 If you have an existing horusdemodlib installation going, we recommend that you remove the horus_demod binary that may have been installed as part of this, to avoid conflicts with the new software structure:
