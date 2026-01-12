@@ -62,11 +62,6 @@ Note that there is no more needed to compile the C parts of the decoder! These a
 If you end up with error messages along the lines of `ERROR: Could not build wheels for cffi which use PEP 517 and cannot be installed directly` then it means we may not be producing python wheels for your platform. You should be able to allow python to build the package automatically during install by installing some additional packages with: `sudo apt-get install python3-cffi libffi-dev`
 You should then be able to re-run the installation command above. It may take some time to build the package.
 
-To update to the most recent testing version, you would run:
-```
-$ pip install -U --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple/ horusdemodlib
-```
-
 From here you can follow the rest of the instructions in the [existing setup guide](https://github.com/projecthorus/horusdemodlib/wiki/1.2--Raspberry-Pi-'Headless'-RX-Guide#3-configuration-file-changes). Make sure you use the startup scripts from the directory you just git clone'd!
 
 When you test out the startup script, you can verify you're running the latest version by looking for a line with:
@@ -75,6 +70,11 @@ INFO: horusdemodlib v0.5.x - horus_demod
 ```
 If you *don't* see this, then it's possible it's using an older version of horus_demod from a previous install.
 
+### Updating the testing version
+To update to the most recent testing version, you would run:
+```
+$ pip install -U --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple/ horusdemodlib
+```
 
 ## How to Transmit
 Our test platform for Horus v3 transmissions has a reprogrammed Vaisala RS41 (RSM4x4/4x5 variant), running a fork of RS41-NFW - https://github.com/darksidelemm/rs41-nfw/
