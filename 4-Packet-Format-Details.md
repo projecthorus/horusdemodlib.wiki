@@ -47,3 +47,11 @@ The 32-byte format is the new standard Horus Binary telemetry format. It is base
 |30 | uint16 | 2 | CRC16-CCITT Checksum |
 
 The custom data fields must be described in [this json file](https://github.com/projecthorus/horusdemodlib/blob/master/custom_field_list.json) which will need a new entry added for each new callsign.
+
+### Horus Binary v3 - 32 byte to 128 byte format
+Horus Binary V3 extends on Horus Binary V2 by using ASN.1 for the packet format encoding along with adding additional 32,48,64,96 and 128 byte frames. Details on the ASN.1 specification can be found [here](https://github.com/projecthorus/horusdemodlib/blob/horusv3dev/horusbinaryv3/README.md). The unique word remains the same as Horus Binary V1 and V2 however the CRC checksum moves to the start and is what is used to determine if the packet is V1/V2 or V3
+
+|Byte No. |Data Type|Size (bytes)|Description|
+|---|---|---|---|
+|0 | uint16 | 2 | CRC16-CCITT Checksum |
+|... | ... | ... | ASN.1 Data |
