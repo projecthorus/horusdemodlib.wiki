@@ -1,3 +1,5 @@
+**Starting from horusdemodlib 0.6.0 it is recommended to use [Horus Binary V3](https://github.com/projecthorus/horusdemodlib/wiki/6-Horus-Binary-V3-Additional-Sensors-and-packet-sizes) for new designs, projects and launches. This format is more flexible and does not require pull requests to be submitted for payload IDs and custom data types**
+
 The Horus Binary v2 format expands the payload ID space from 8 to 16-bits (for 65535 possible payload IDs), and allows for 9 bytes of user-customisable payload data. How these 9 bytes are used is up to the payload designer, but needs to be described in a way that allows the Horus Binary decoder to interpret the bytes, and produce a [UKHAS-compliant](https://ukhas.org.uk/communication:protocol) telemetry sentence suitable for uploading to the [Habitat](http://habitat.habhub.org/) database (and hence displayed on the HabHub tracker). 
 
 ## Horus Binary v2 Packet Format Re-cap
