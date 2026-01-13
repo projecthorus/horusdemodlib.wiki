@@ -8,7 +8,7 @@ Above: Spectrogram of the Horus Binary 4-FSK modem signal.
 Written by: 
 * Python Library - Mark Jessop <vk5qi@rfhead.net>
 * FSK Modem - [David Rowe](http://rowetel.com)
-* FSK Modem Python Wrapper & Horus v3 ASN.1 Encoding - [XSSFox](https://sprocketfox.io/xssfox/)
+* FSK Modem Python Wrapper & Horus v3 ASN.1 Encoding - [xssfox](https://sprocketfox.io/xssfox/)
 
 ## What is it?
 This repository contains:
