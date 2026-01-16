@@ -20,9 +20,9 @@ We currently have Horus v3 implemented in the following:
 ### Cross-Platform - WebHorus-Dev
 * WebHorus (Development Version) - [https://horus-dev.sondehub.org/](https://horus-dev.sondehub.org/)
 
-### Windows - Horus-GUI
+### Windows / OSX - Horus-GUI
 * Horus-GUI v0.5.0-beta
-  * If you have a Github account, [go here](https://github.com/projecthorus/horus-gui/actions) and pick the latest workflow run with 0.5.0 in the name, and scroll to the bottom of the page to download the binary for your system. Unfortunately the OSX builds are currently broken.
+  * If you have a Github account, [go here](https://github.com/projecthorus/horus-gui/actions) and pick the latest workflow run with 0.5.0 in the name, and scroll to the bottom of the page to download the binary for your system. Note that we only support OSX 13 or newer.
   * If you don't have a Github account, the Windows binary is [available here.](https://www.dropbox.com/scl/fi/mcubl72wcqzdgrgaj5a4m/horus-gui_v0.5.0-beta_WIN64.zip?rlkey=mewe5s7t4rr6c9pai4jy6f6di&dl=0)
 
 ### Linux
