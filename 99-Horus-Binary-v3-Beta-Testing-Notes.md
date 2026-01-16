@@ -26,7 +26,7 @@ We currently have Horus v3 implemented in the following:
   * If you don't have a Github account, the Windows binary is [available here.](https://www.dropbox.com/scl/fi/mcubl72wcqzdgrgaj5a4m/horus-gui_v0.5.0-beta_WIN64.zip?rlkey=mewe5s7t4rr6c9pai4jy6f6di&dl=0)
 
 ### Linux
-We have an updated version of the horusdemodlib python library available in TestPyPi. Installing this isn't too difficult, though make sure you have at least Python 3.9 available on your system. If you're running an older version of Raspbian/Debian which has Python 3.8 or older, then it's time to update! We've tested horusdemodlib on Debian/Raspbian Trixie.
+We have an updated version of the horusdemodlib python library available in TestPyPi. Installing this isn't too difficult, though make sure you have at least Python 3.9 available on your system. If you're running an older version of Raspbian/Debian which has Python 3.8 or older, then it's time to update! We've tested horusdemodlib on Debian/Raspbian Trixie, Bullseye and Bookworm.
 
 Make sure you have the following packages installed:
 ```
