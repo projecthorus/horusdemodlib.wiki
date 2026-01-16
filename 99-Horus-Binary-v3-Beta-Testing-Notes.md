@@ -1,4 +1,4 @@
-Last Updated: 2026-01-08
+Last Updated: 2026-01-17
 
 **Warning: This page may get out of date very quickly as we move towards the full release of Horus v3. If in doubt, check with us on [discord](https://sondehub.org/go/discord)**
 
