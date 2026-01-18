@@ -19,6 +19,9 @@ A worked example for generating and encoding these packets is available in the [
 ### Horus Binary v2 Mode
 The v2 mode works exactly the same way as the v1 mode, though with a [32-byte long packet](https://github.com/projecthorus/horusdemodlib/wiki/4-Packet-Format-Details#horus-binary-v2---32-byte-format). 
 
+### Horus Binary v3 Mode
+The v3 mode moves the CRC-16 to the front of the packet, and uses ASN.1 UPER encoding. Data frames can be either 32, 48, 64, 96 or 128 bytes in length. The preamble, unique word, and all other encoding aspects (FEC, scrambling, interleaving) are the same as Horus v1 and v2.
+
 ### RTTY (UKHAS-Standard Sentences)
 [UKHAS-standard](https://ukhas.org.uk/communication:protocol) telemetry sentences sent via RTTY can also be decoded by this modem, with slightly better performance than fldigi. This telemetry takes the general form:
 ```
