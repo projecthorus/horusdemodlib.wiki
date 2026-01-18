@@ -25,7 +25,7 @@ A HAB telemetry payload transmitting Horus Binary format telemetry can provide p
 
 This means potentially longer decoding range, both in the air, and on the ground. The modem uses rate [Golay(23,12)](https://en.wikipedia.org/wiki/Binary_Golay_code) forward-error correction, so you'll have far less issues with failed packet decodes.
 
-The ye-olde RTTY transmitters used by many high-altitude balloon flights encode telemetry as ASCII text. This is very wasteful compared to just sending data as raw binary types. RTTY also uses [RS232](https://en.wikipedia.org/wiki/RS-232) framing, which means even more overhead. Horus Binary uses a binary packet format, which gets the basic tracking data across in just 22 bytes. Information on the packet and framing format is [available here](https://github.com/projecthorus/horusdemodlib/wiki/2---Modem-Details).
+The ye-olde RTTY transmitters used by many high-altitude balloon flights encode telemetry as ASCII text. This is very wasteful compared to just sending data as raw binary types. RTTY also uses [RS232](https://en.wikipedia.org/wiki/RS-232) framing, which means even more overhead. Horus Binary uses a binary packet format, which gets the basic tracking data across in as low as 32 bytes. Information on the packet and framing format is [available here](https://github.com/projecthorus/horusdemodlib/wiki/2---Modem-Details).
 
 The current Horus Binary modem uses ~1kHz of bandwidth, so can be received using conventional single-sideband receivers, just like you would do with a RTTY payload. Software-Defined Radio receivers can also be used.
 
@@ -73,13 +73,11 @@ There is also replacement firmware for Meteomodem M20 radiosondes available here
 
 Roel Kroes has also written firmware for a custom balloon payload using the RadioLib method, available here: https://github.com/RoelKroes/HorusBinary_Tracker
 
-**If you are going to fly your own payload using Horus Binary, you must get a payload ID allocated for your use. This can be done by [submitting an issue](https://github.com/projecthorus/horusdemodlib/issues/new/choose) or a pull request to this repository, or e-mailing me at vk5qi (at) rfhead.net - NOTE: I will no longer be assigning Horus v1 IDs. Please switch to using firmware that supports the Horus Binary v2 format, e.g. [RS41ng](https://github.com/mikaelnousiainen/RS41ng)**
+**If you are going to fly your own payload using Horus Binary v2 (Note - Horus Binary v3 doesn't require you to get a payload ID!), you must get a payload ID allocated for your use. This can be done by [submitting an issue](https://github.com/projecthorus/horusdemodlib/issues/new/choose) or a pull request to this repository, or e-mailing me at vk5qi (at) rfhead.net **
 
 **Do not use the testing (4FSKTEST-V2 / 4FSKTEST-V3) payload ID or callsign on an actual launch!**
 
 Payloads will automatically appear on the [SondeHub-Amateur tracker](https://amateur.sondehub.org/) with no configuration required.
-
-For further information on configuring the RS41ng firmware for Horus Binary transmissions, [refer here](https://github.com/projecthorus/horusdemodlib/wiki/9-Recommended-RS41ng-Configuration-for-Horus-Binary).
 
 
 ## Contacts
