@@ -1,6 +1,6 @@
 Last Updated: 2026-01-18
 
-**IMPORTANT: horusdemodlib v0.6.0 has now been released.**
+**IMPORTANT: horusdemodlib v0.6.0 has now been released. Please refer to the [main wiki page](https://github.com/projecthorus/horusdemodlib/wiki) for links to setup guides. The below information is for historical reference only.**
 
 This page provides information on how you can get involved in testing out the Horus Binary v3 ('Horus v3') mode.
 
@@ -54,6 +54,7 @@ $ . venv/bin/activate
 
 Now install the testing version of this library by running:
 ```
+DON'T DO THIS ANYMORE - Use the main install guides. Left here for future reference only.
 $ pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple/ horusdemodlib
 ```
 
