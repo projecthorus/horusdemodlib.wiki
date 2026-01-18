@@ -1,6 +1,6 @@
-Last Updated: 2026-01-17
+Last Updated: 2026-01-18
 
-**Warning: This page may get out of date very quickly as we move towards the full release of Horus v3. If in doubt, check with us on [discord](https://sondehub.org/go/discord)**
+**IMPORTANT: horusdemodlib v0.6.0 has now been released.**
 
 This page provides information on how you can get involved in testing out the Horus Binary v3 ('Horus v3') mode.
 
@@ -33,7 +33,7 @@ Make sure you have the following packages installed:
 git python3-pip python3-venv python3-dev python3-cffi libffi-dev
 ```
 
-If you have an existing horusdemodlib installation going, we recommend that you remove the horus_demod binary that may have been installed as part of this, to avoid conflicts with the new software structure:
+If you have an existing horusdemodlib installation running, we recommend that you remove the horus_demod binary that may have been installed as part of this, to avoid conflicts with the new software structure:
 ```
 sudo rm /usr/local/bin/horus_demod
 ```
