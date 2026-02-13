@@ -12,7 +12,7 @@ The payload consists of a [binary packet](https://github.com/projecthorus/horusd
 
 Packets are then transmitted using **4FSK modulation**, at a default **100 baud**. Symbols are encoded 'naturally', not grey-coded, i.e. symbol 0 = 00, 1 = 01, 2 = 10, 3 = 11. The spacing of the four tones is not always critical - as long as they are fully contained within the receiver passband the modem will find and demodulate the signal, however improved performance can be achieved if the tone spacing is known. The default expected tone spacing is 270 Hz (a limitation of the PLL resolution of the Si4032 radio IC).
 
-At high SNRs (>0 dB), the modem can tolerate up to +/- 5000 ppm (0.5%) symbol rate error before decoding performance degrades. At lower SNRs (e.g. about -5 dB, where the modem has about 50% valid decodes), decoding performance will degrade with more than +/- 3000 ppm (0.3%) symbol rate error. Keep this in mind when clocking your microcontrollers!
+At high SNRs (>0 dB), the modem can tolerate up to +/- 5000 ppm (0.5%) symbol rate error before decoding performance degrades. At lower SNRs (e.g. about -5 dB, where the modem has about 50% packet error rate), decoding performance will degrade with more than +/- 3000 ppm (0.3%) symbol rate error. Keep this in mind when clocking your microcontrollers!
 
 A worked example for generating and encoding these packets is available in the [RS41HUP](https://github.com/darksidelemm/RS41HUP/blob/master/main.c#L401) repository. (TODO: Update this to the Horus v3 implementation in RS41ng once that's done.)
 
