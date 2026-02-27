@@ -2,7 +2,6 @@ Last Updated: 2026-01-18
 
 **IMPORTANT: horusdemodlib v0.6.0 has now been released. Please refer to the [main wiki page](https://github.com/projecthorus/horusdemodlib/wiki) for links to setup guides. The below information is for historical reference only.**
 
-This page provides information on how you can get involved in testing out the Horus Binary v3 ('Horus v3') mode.
 
 ## Aims of Horus Binary v3
 Horus v3 was developed with the aim of making the transmitted packet format more flexible and (for the most part) _self-describing_.
@@ -15,6 +14,8 @@ Some key points about this new format:
 * The underlying 4FSK modem is (mostly) unchanged. Some modifications were required to handle the multiple packet lengths. We are still using Golay(23,12) FEC. **The decoder is backwards compatible with Horus v1 and v2.**
 
 ## How to Receive (while Horus v3 is in beta)
+**Information below retained for historical purposes only - please us the main install guides!**
+
 We currently have Horus v3 implemented in the following:
 
 ### Cross-Platform - WebHorus-Dev
