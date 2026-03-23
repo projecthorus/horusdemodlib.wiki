@@ -67,8 +67,8 @@ These radiosondes are launched in many places around the world, so go hunting an
 
 I can recommend the following firmware to flash onto these radiosondes:
 * [RS41ng](https://github.com/mikaelnousiainen/RS41ng) - Highly featured, supports lots of external sensor options, and can also transmit other modes. This firmware also supports the Graw DFM17 radiosonde, which is also very commonly available.
-  * This fork, within its stm32_ll branch, supports the newer RS41 PCB revisions: https://github.com/ke5gdb/RS41ng/tree/stm32_ll
-* [RS41-NFW](https://github.com/Nevvman18/rs41-nfw) - Another option, however the current version (v65) has some known decoding issues.
+  * This fork, within its stm32_ll branch, supports the newer RS41 PCB revisions and supports Horus V3: https://github.com/ke5gdb/RS41ng/tree/stm32_ll
+* [RS41-NFW](https://github.com/Nevvman18/rs41-nfw) - Another option which supports Horus V3, however the current version (v65) has some known decoding issues.
 
 There is also replacement firmware for Meteomodem M20 radiosondes available here: https://github.com/sq2ips/m20-custom-firmware
 
