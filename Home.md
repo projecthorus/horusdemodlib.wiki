@@ -60,23 +60,21 @@ You can also often find the frequency of flights by looking at the payload infor
 There is also some general information about running the modem from the command-line [available here](https://github.com/projecthorus/horusdemodlib/wiki/2---Modem-Details#usage---horus-demod).
 
 ## How do I transmit it?
-A worked example of generating and transmitting Horus Binary telemetry on Arduino, using the RadioLib library, is available here: https://github.com/projecthorus/horusbinary_radiolib
-
 Currently the most common platform for Horus Binary telemetry transmission is the Vaisala RS41 radiosonde. Using [radiosonde_auto_rx](https://github.com/projecthorus/radiosonde_auto_rx) we track and recover these radiosonde and reprogram them with open source firmware, which generates the Horus Binary modulation. 
 These radiosondes are launched in many places around the world, so go hunting and get your own free balloon tracker!
 
 I can recommend the following firmware to flash onto these radiosondes:
-* [RS41ng](https://github.com/mikaelnousiainen/RS41ng) - Highly featured, supports lots of external sensor options, and can also transmit other modes. This firmware also supports the Graw DFM17 radiosonde, which is also very commonly available.
-  * This fork, within its stm32_ll branch, supports the newer RS41 PCB revisions and supports Horus V3: https://github.com/ke5gdb/RS41ng/tree/stm32_ll
-* [RS41-NFW](https://github.com/Nevvman18/rs41-nfw) - Another option which supports Horus V3, however the current version (v65) has some known decoding issues.
+* **Recommended:**[RS41ng](https://github.com/mikaelnousiainen/RS41ng) - Highly featured, supports Horus v3, supports lots of external sensor options, and can also transmit other modes. This firmware supports all variants of the Vaisala RS41 and the Graw DFM17 radiosonde. 
+
+* [RS41-NFW](https://github.com/Nevvman18/rs41-nfw) - Another option which supports Horus v3, _however the current version (v65) has issues which may make it unreliable for use on a launch._
 
 There is also replacement firmware for Meteomodem M20 radiosondes available here: https://github.com/sq2ips/m20-custom-firmware
 
-Roel Kroes has also written firmware for a custom balloon payload using the RadioLib method, available here: https://github.com/RoelKroes/HorusBinary_Tracker
+Roel Kroes has also written firmware for a ESP32-based balloon payload using the RadioLib method, available here: https://github.com/RoelKroes/TBTracker-ESP32/
 
-**If you are going to fly your own payload using Horus Binary v2 (Note - Horus Binary v3 doesn't require you to get a payload ID!), you must get a payload ID allocated for your use. This can be done by [submitting an issue](https://github.com/projecthorus/horusdemodlib/issues/new/choose) or a pull request to this repository, or e-mailing me at vk5qi (at) rfhead.net **
+A worked example of generating and transmitting Horus Binary telemetry (though this has not been updated to support v3) on Arduino, using the RadioLib library, is available here: https://github.com/projecthorus/horusbinary_radiolib 
 
-**Do not use the testing (4FSKTEST-V2 / 4FSKTEST-V3) payload ID or callsign on an actual launch!**
+**Do not use the default/testing (4FSKTEST-V2 / 4FSKTEST-V3) payload ID or callsign on an actual launch!**
 
 Payloads will automatically appear on the [SondeHub-Amateur tracker](https://amateur.sondehub.org/) with no configuration required.
 
