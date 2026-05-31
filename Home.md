@@ -63,6 +63,8 @@ There is also some general information about running the modem from the command-
 Currently the most common platform for Horus Binary telemetry transmission is the Vaisala RS41 radiosonde. Using [radiosonde_auto_rx](https://github.com/projecthorus/radiosonde_auto_rx) we track and recover these radiosonde and reprogram them with open source firmware, which generates the Horus Binary modulation. 
 These radiosondes are launched in many places around the world, so go hunting and get your own free balloon tracker!
 
+**Please note that we are no longer issuing Horus v2 Payload IDs. Please switch to software which supports Horus v3.**
+
 I can recommend the following firmware to flash onto these radiosondes:
 * **Recommended:**[RS41ng](https://github.com/mikaelnousiainen/RS41ng) - Highly featured, supports Horus v3, supports lots of external sensor options, and can also transmit other modes. This firmware supports all variants of the Vaisala RS41 and the Graw DFM17 radiosonde. 
 
