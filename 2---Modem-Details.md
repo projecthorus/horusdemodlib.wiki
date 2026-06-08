@@ -14,7 +14,7 @@ Packets are then transmitted using **4FSK modulation**, at a default **100 baud*
 
 At high SNRs (>0 dB), the modem can tolerate up to +/- 5000 ppm (0.5%) symbol rate error before decoding performance degrades. At lower SNRs (e.g. about -5 dB, where the modem has about 50% packet error rate), decoding performance will degrade with more than +/- 3000 ppm (0.3%) symbol rate error. Keep this in mind when clocking your microcontrollers!
 
-A worked example for generating and encoding these packets is available in the [RS41HUP](https://github.com/darksidelemm/RS41HUP/blob/master/main.c#L401) repository. (TODO: Update this to the Horus v3 implementation in RS41ng once that's done.)
+A worked example for generating and encoding these packets is available in the [RS41ng](https://github.com/mikaelnousiainen/RS41ng/blob/main/src/codecs/horus/horus_packet_v3.c#L36) repository.
 
 ### RTTY (UKHAS-Standard Sentences)
 [UKHAS-standard](https://ukhas.org.uk/communication:protocol) telemetry sentences sent via RTTY can also be decoded by this modem, with slightly better performance than fldigi. This telemetry takes the general form:
