@@ -68,7 +68,7 @@ These radiosondes are launched in many places around the world, so go hunting an
 I can recommend the following firmware to flash onto these radiosondes:
 * **Recommended:**[RS41ng](https://github.com/mikaelnousiainen/RS41ng) - Highly featured, supports Horus v3, supports lots of external sensor options, and can also transmit other modes. This firmware supports all variants of the Vaisala RS41 and the Graw DFM17 radiosonde. 
 
-* **NOT RECOMMENDED** [RS41-NFW](https://github.com/Nevvman18/rs41-nfw) - Another option which supports Horus v3, _however the current version (v65) has issues which may make it unreliable for use on a launch._
+* [RS41-NFW](https://github.com/Nevvman18/rs41-nfw) - Another option which supports Horus v3, and supports use of the stock sensor stalk, using SondeHub-Sourced calibration data.
 
 There is also replacement firmware for Meteomodem M20 radiosondes available here: https://github.com/sq2ips/m20-custom-firmware
 
